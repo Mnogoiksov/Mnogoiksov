@@ -14,14 +14,16 @@ I'm interested in how things work — software, businesses, cars, electronics an
 
 | Project | What it's about |
 | :--- | :--- |
-| **WreckWise** | Collision repair management, job tracking, technician time, operational dashboards and AI analytics. Used by the team at JAM Collision in daily operations. |
-| **EazyInWay** | A transportation marketplace with AI voice agents, call analysis, business discovery, email automation and content management. |
-| **CarBuyer** | Vehicle research, market comparisons, VIN data, repair estimates and auction purchasing analysis. |
+| **[WreckWise](https://github.com/Mnogoiksov/wreckwise)** | Collision repair management, job tracking, technician time, operational dashboards and AI analytics. Used by the team at JAM Collision in daily operations. |
+| **[EazyInWay](https://github.com/Mnogoiksov/eazyinway)** | A transportation marketplace with AI voice agents, call analysis, business discovery, email automation and content management. |
+| **[CarBuyer](https://github.com/Mnogoiksov/carbuyer)** | Vehicle research, market comparisons, VIN data, repair estimates and auction purchasing analysis. |
 | **Capital Auction Assistant** | Browser-based auction research, condition reports, fees, comparable listings and observed sale-price tracking. |
-| **ScanOBD** | Automotive diagnostics, vehicle data, diagnostic adapters and reporting. |
+| **[ScanOBD](https://github.com/Mnogoiksov/scanobd)** | Automotive diagnostics, vehicle data, diagnostic adapters and reporting. |
 | **My History Tree** | Family trees, personal archives, memories and multimedia. |
 | **CreatorTV** | Creator tools, media workflows and broadcast scheduling. |
 | **PipeCount** | Construction drawing analysis and material takeoff. |
+
+The linked repositories contain selected source samples and technical documentation. Full applications and private project data are not distributed there.
 
 I also experiment with computer vision, video processing, electronics and small hardware projects.
 
