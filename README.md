@@ -17,11 +17,12 @@ I'm interested in how things work — software, businesses, cars, electronics an
 | **[WreckWise](https://github.com/Mnogoiksov/wreckwise)** | Collision repair management, job tracking, technician time, operational dashboards and AI analytics. Used by the team at JAM Collision in daily operations. |
 | **[EazyInWay](https://github.com/Mnogoiksov/eazyinway)** | A transportation marketplace with AI voice agents, call analysis, business discovery, email automation and content management. |
 | **[CarBuyer](https://github.com/Mnogoiksov/carbuyer)** | Vehicle research, market comparisons, VIN data, repair estimates and auction purchasing analysis. |
+| **[Car Publisher](https://github.com/Mnogoiksov/car-publisher)** | Automotive inventory, listing preparation and publication workflow automation. |
 | **Capital Auction Assistant** | Browser-based auction research, condition reports, fees, comparable listings and observed sale-price tracking. |
 | **[ScanOBD](https://github.com/Mnogoiksov/scanobd)** | Automotive diagnostics, vehicle data, diagnostic adapters and reporting. |
 | **My History Tree** | Family trees, personal archives, memories and multimedia. |
-| **CreatorTV** | Creator tools, media workflows and broadcast scheduling. |
-| **PipeCount** | Construction drawing analysis and material takeoff. |
+| **[CreatorTV](https://github.com/Mnogoiksov/creatortv)** | Creator tools, media workflows and broadcast scheduling. |
+| **[PipeCount](https://github.com/Mnogoiksov/pipecount)** | Layered PDF validation and construction estimating workflows. |
 
 The linked repositories contain selected source samples and technical documentation. Full applications and private project data are not distributed there.
 
