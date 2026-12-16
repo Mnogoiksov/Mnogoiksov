@@ -1,47 +1,50 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Sergei Ustenko — Builder by nature. AI, automation and business software." width="100%">
+  <img src="assets/profile-banner.svg" alt="Sergei Ustenko — Software, systems and experiments" width="100%">
 </p>
 
-### Hey, I'm Sergei 👋
+## 👋 About me
 
-I'm a hands-on product builder with a background in computer programming, business operations and automotive repair. I've run businesses, managed a collision shop, and spent a lot of time turning everyday problems into software.
+I'm Sergei, based in Pennsylvania. My background is in computer programming, entrepreneurship and automotive operations.
 
-I like building things that actually do something: a system that helps a shop run smoothly, an AI agent that handles a conversation, or a tool that makes sense of a messy pile of data. I enjoy the whole process — from figuring out what is broken to designing, building, testing and improving a solution.
+I'm interested in how things work — software, businesses, cars, electronics and the systems that connect them. A lot of my projects start with an everyday problem, a question, or simply curiosity about a new technology.
 
 > If I have to do the same thing twice, I start wondering whether it needs a script.
 
-### 🛠️ What I've been building
+## 🧩 Projects
 
-| Project | A little about it |
+| Project | What it's about |
 | :--- | :--- |
-| **WreckWise** | A collision-shop CRM with job tracking, technician time, department workflows, operational dashboards and AI management recommendations. The team at JAM Collision used it in daily operations. |
-| **EazyInWay** | A transportation marketplace with an admin platform for AI voice agents, call analysis, business discovery, email workflows and AI-assisted news and marketing content. |
-| **CarBuyer** | Vehicle research and auction decision support: VIN data, market comparisons, repair estimates, purchasing costs and risk analysis. |
-| **Capital Auction Assistant** | Browser-based tools for condition reports, auction fees, comparable listings and observed sale-price tracking. |
-| **ScanOBD** | Vehicle diagnostic software integrating diagnostic adapters, vehicle data and reports. |
+| **WreckWise** | Collision repair management, job tracking, technician time, operational dashboards and AI analytics. Used by the team at JAM Collision in daily operations. |
+| **EazyInWay** | A transportation marketplace with AI voice agents, call analysis, business discovery, email automation and content management. |
+| **CarBuyer** | Vehicle research, market comparisons, VIN data, repair estimates and auction purchasing analysis. |
+| **Capital Auction Assistant** | Browser-based auction research, condition reports, fees, comparable listings and observed sale-price tracking. |
+| **ScanOBD** | Automotive diagnostics, vehicle data, diagnostic adapters and reporting. |
+| **My History Tree** | Family trees, personal archives, memories and multimedia. |
+| **CreatorTV** | Creator tools, media workflows and broadcast scheduling. |
+| **PipeCount** | Construction drawing analysis and material takeoff. |
 
-**Outside the automotive world:** I've also explored family-history software (My History Tree), AI-assisted media processing, creator tools (CreatorTV), construction takeoff software (PipeCount), and small hardware and computer vision experiments.
+I also experiment with computer vision, video processing, electronics and small hardware projects.
 
-The projects here are independent development work. Public examples and demos are shared selectively; private business data and credentials stay private.
+## ⚙️ Technologies
 
-### ⚙️ My toolbox
+**Languages**  
+Python · JavaScript · TypeScript · SQL
 
-**AI & automation** — OpenAI API · Retell AI · LLM integration · voice agents · workflow automation
+**Web & backend**  
+React · Next.js · Node.js · NestJS · FastAPI
 
-**Applications** — Python · JavaScript · TypeScript · React · Next.js · Node.js · NestJS · FastAPI
+**Data & integrations**  
+PostgreSQL · SQLite · Prisma · REST APIs · Webhooks · WebSockets
 
-**Data & integrations** — PostgreSQL · SQLite · Prisma · REST APIs · Webhooks · WebSockets
+**AI & automation**  
+OpenAI API · Retell AI · LLM integration · Voice agents · AI-assisted development
 
-I use AI-assisted development alongside debugging, functional testing and hands-on experimentation. The goal isn't to use AI everywhere; it's to build something useful and understand how it works.
+## 🔬 Interests
 
-### 🔧 From the shop floor to software
+AI and automation · Product development · Business systems · Automotive technology · Computer vision · Electronics
 
-My time managing collision repair operations taught me to look at software from the user's side: what slows people down, what information is missing, and what can be made easier. WreckWise grew directly out of that experience.
+Most of my projects are a combination of these interests. Some started as tools for real business operations; others as personal experiments.
 
-I enjoy learning new technologies, connecting systems and making practical tools — even when a small idea turns into a much bigger project.
-
-### Let's build something useful
-
-I'm based in Levittown, Pennsylvania, and open to opportunities in **AI solutions, business automation, application development and automotive technology**.
-
-Thanks for stopping by!
+<p align="center">
+  <sub>Always curious. Usually building something.</sub>
+</p>
