@@ -1,36 +1,47 @@
-# Sergei Ustenko
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Sergei Ustenko — Builder by nature. AI, automation and business software." width="100%">
+</p>
 
-**AI Solutions · Business Automation · Application Development**
+### Hey, I'm Sergei 👋
 
-I build practical software that connects real business operations with AI, data and automation. My background combines computer programming, product development and hands-on automotive operations management.
+I'm a hands-on product builder with a background in computer programming, business operations and automotive repair. I've run businesses, managed a collision shop, and spent a lot of time turning everyday problems into software.
 
-My approach: understand the workflow, design a solution, integrate the right technologies, and test the result. I use AI-assisted development as part of that process.
+I like building things that actually do something: a system that helps a shop run smoothly, an AI agent that handles a conversation, or a tool that makes sense of a messy pile of data. I enjoy the whole process — from figuring out what is broken to designing, building, testing and improving a solution.
 
-## Selected projects
+> If I have to do the same thing twice, I start wondering whether it needs a script.
 
-| Project | What I built |
-| --- | --- |
-| **WreckWise** | AI-integrated CRM and workflow management for collision repair shops: job tracking, technician time, department coordination, analytics and management recommendations. Used in daily operations by the JAM Collision team. |
-| **EazyInWay** | Transportation marketplace with an administrative platform for AI voice agents, call analysis, business discovery, email workflows, and AI-assisted content management. |
-| **CarBuyer** | Vehicle research and auction decision-support tools for market comparisons, VIN data, repair estimates, risk analysis and purchasing costs. |
-| **Capital Auction Assistant** | Browser-based auction research assistant with condition-report analysis, fee calculations, comparable listings and observed sale-price tracking. |
-| **ScanOBD** | Automotive diagnostic software project integrating vehicle data, diagnostic adapters and reporting workflows. |
+### 🛠️ What I've been building
 
-These are independent software projects. Public code samples and demonstrations will be added after review; full production configurations and business data are not included in this profile.
+| Project | A little about it |
+| :--- | :--- |
+| **WreckWise** | A collision-shop CRM with job tracking, technician time, department workflows, operational dashboards and AI management recommendations. The team at JAM Collision used it in daily operations. |
+| **EazyInWay** | A transportation marketplace with an admin platform for AI voice agents, call analysis, business discovery, email workflows and AI-assisted news and marketing content. |
+| **CarBuyer** | Vehicle research and auction decision support: VIN data, market comparisons, repair estimates, purchasing costs and risk analysis. |
+| **Capital Auction Assistant** | Browser-based tools for condition reports, auction fees, comparable listings and observed sale-price tracking. |
+| **ScanOBD** | Vehicle diagnostic software integrating diagnostic adapters, vehicle data and reports. |
 
-## Technical experience
+**Outside the automotive world:** I've also explored family-history software (My History Tree), AI-assisted media processing, creator tools (CreatorTV), construction takeoff software (PipeCount), and small hardware and computer vision experiments.
 
-| Area | Tools and technologies |
-| --- | --- |
-| AI & automation | OpenAI API, Retell AI, LLM integration, voice agents, workflow automation |
-| Application development | Python, JavaScript, TypeScript, React, Next.js, Node.js, NestJS, FastAPI |
-| Data & integrations | PostgreSQL, SQLite, Prisma, REST APIs, webhooks, WebSockets |
-| Business systems | CRM, operational dashboards, requirements analysis, functional testing, troubleshooting |
+The projects here are independent development work. Public examples and demos are shared selectively; private business data and credentials stay private.
 
-## Professional background
+### ⚙️ My toolbox
 
-- Former Operations Manager at JAM Collision.
-- Computer programming education and hands-on experience building business applications.
-- Interested in AI solutions, business automation, internal tools and automotive technology.
+**AI & automation** — OpenAI API · Retell AI · LLM integration · voice agents · workflow automation
 
-Open to opportunities where I can turn operational challenges into useful software.
+**Applications** — Python · JavaScript · TypeScript · React · Next.js · Node.js · NestJS · FastAPI
+
+**Data & integrations** — PostgreSQL · SQLite · Prisma · REST APIs · Webhooks · WebSockets
+
+I use AI-assisted development alongside debugging, functional testing and hands-on experimentation. The goal isn't to use AI everywhere; it's to build something useful and understand how it works.
+
+### 🔧 From the shop floor to software
+
+My time managing collision repair operations taught me to look at software from the user's side: what slows people down, what information is missing, and what can be made easier. WreckWise grew directly out of that experience.
+
+I enjoy learning new technologies, connecting systems and making practical tools — even when a small idea turns into a much bigger project.
+
+### Let's build something useful
+
+I'm based in Levittown, Pennsylvania, and open to opportunities in **AI solutions, business automation, application development and automotive technology**.
+
+Thanks for stopping by!
