@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="270" viewBox="0 0 1120 270" role="img" aria-labelledby="title desc">
-<title id="title">Sergei Ustenko — Builder by nature.</title><desc id="desc">AI, automation and business software. A stylized workflow from problem to code to useful tools.</desc>
+<title id="title">Sergei Ustenko — Software, systems &amp; experiments</title><desc id="desc">AI, automation and business software. A stylized workflow from problem to code to useful tools.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0e1b2d"/><stop offset="1" stop-color="#192b3d"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#91bbcc" stroke-opacity=".08"/></pattern></defs>
 <rect width="1120" height="270" rx="20" fill="url(#bg)"/><rect width="1120" height="270" rx="20" fill="url(#grid)"/>
 <rect x="42" y="38" width="5" height="194" rx="2" fill="#59ddc3"/>
 <g font-family="system-ui, -apple-system, sans-serif">
 <text x="66" y="72" font-size="16" font-weight="600" letter-spacing="3" fill="#8bd9c8">HELLO, WORLD.</text>
 <text x="64" y="132" font-size="52" font-weight="700" fill="#f0f6fc">Sergei Ustenko</text>
-<text x="66" y="175" font-size="27" font-weight="500" fill="#e0e8ef">Builder by nature.</text>
-<text x="66" y="213" font-size="18" fill="#b1c7d7">AI · AUTOMATION · BUSINESS SOFTWARE</text>
+<text x="66" y="175" font-size="27" font-weight="500" fill="#e0e8ef">Software, systems &amp; experiments.</text>
+<text x="66" y="213" font-size="18" fill="#b1c7d7">AI · AUTOMATION · AUTOMOTIVE TECHNOLOGY</text>
 </g>
 <g transform="translate(796 40)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <rect x="0" y="0" width="268" height="190" rx="16" fill="#0e1b2d" stroke="#365469"/>
