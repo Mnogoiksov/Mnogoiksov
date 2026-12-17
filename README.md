@@ -18,9 +18,10 @@ I'm interested in how things work — software, businesses, cars, electronics an
 | **[EazyInWay](https://github.com/Mnogoiksov/eazyinway)** | A transportation marketplace with AI voice agents, call analysis, business discovery, email automation and content management. |
 | **[CarBuyer](https://github.com/Mnogoiksov/carbuyer)** | Vehicle research, market comparisons, VIN data, repair estimates and auction purchasing analysis. |
 | **[Car Publisher](https://github.com/Mnogoiksov/car-publisher)** | Automotive inventory, listing preparation and publication workflow automation. |
+| **[Auction Instant Monitor](https://github.com/Mnogoiksov/auction-instant-monitor)** | Native macOS monitoring dashboard and event-driven notifications. |
 | **Capital Auction Assistant** | Browser-based auction research, condition reports, fees, comparable listings and observed sale-price tracking. |
 | **[ScanOBD](https://github.com/Mnogoiksov/scanobd)** | Automotive diagnostics, vehicle data, diagnostic adapters and reporting. |
-| **My History Tree** | Family trees, personal archives, memories and multimedia. |
+| **[My History Tree](https://github.com/Mnogoiksov/myhistorytree)** | Family trees, personal archives, memories and multimedia. |
 | **[CreatorTV](https://github.com/Mnogoiksov/creatortv)** | Creator tools, media workflows and broadcast scheduling. |
 | **[PipeCount](https://github.com/Mnogoiksov/pipecount)** | Layered PDF validation and construction estimating workflows. |
 
