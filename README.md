@@ -4,7 +4,9 @@
 
 ## 👋 About me
 
-I'm Sergei, based in Pennsylvania. My background is in computer programming, entrepreneurship and automotive operations.
+I'm Sergei, based in Pennsylvania. My background combines computer programming, entrepreneurship and automotive operations, including collision repair management. I build software and AI-enabled tools around practical business workflows — from repair production and vehicle acquisition to communications, content and marketing automation.
+
+**Focus:** Automotive Technology · Business Systems · AI Integration · Application Development
 
 I'm interested in how things work — software, businesses, cars, electronics and the systems that connect them. A lot of my projects start with an everyday problem, a question, or simply curiosity about a new technology.
 
@@ -12,10 +14,12 @@ I'm interested in how things work — software, businesses, cars, electronics an
 
 ## 🧩 Projects
 
+**Start here:** [Collision center workflows](https://github.com/Mnogoiksov/wreckwise) · [AI and communications](https://github.com/Mnogoiksov/eazyinway) · [Vehicle acquisition](https://github.com/Mnogoiksov/carbuyer) · [Offline diagnostics code and tests](https://github.com/Mnogoiksov/scanobd)
+
 | Project | What it's about |
 | :--- | :--- |
 | **[WreckWise](https://github.com/Mnogoiksov/wreckwise)** | Collision repair management, job tracking, technician time, operational dashboards and AI analytics. Used by the team at JAM Collision in daily operations. |
-| **[EazyInWay](https://github.com/Mnogoiksov/eazyinway)** | A transportation marketplace with AI voice agents, call analysis, business discovery, email automation and content management. |
+| **[EazyInWay](https://github.com/Mnogoiksov/eazyinway)** | A transportation marketplace with AI voice agents, call analysis, business discovery, email automation and [AI-assisted news-to-social publishing](https://github.com/Mnogoiksov/eazyinway/blob/main/screenshots/09-social-news-composer.png) to Facebook, LinkedIn and Instagram. |
 | **[CarBuyer](https://github.com/Mnogoiksov/carbuyer)** | Vehicle research, market comparisons, VIN data, repair estimates and auction purchasing analysis. |
 | **[Car Publisher](https://github.com/Mnogoiksov/car-publisher)** | Automotive inventory, listing preparation and publication workflow automation. |
 | **[Auction Instant Monitor](https://github.com/Mnogoiksov/auction-instant-monitor)** | Native macOS monitoring dashboard and event-driven notifications. |
