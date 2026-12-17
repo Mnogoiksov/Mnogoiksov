@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Sergei Ustenko — Software, systems and experiments" width="100%">
+  <img src="assets/profile-banner.svg" alt="Sergei — Software, systems and experiments" width="100%">
 </p>
 
 ## 👋 About me
